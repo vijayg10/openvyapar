@@ -1,0 +1,16 @@
+{
+  "title": "விலைப்பட்டி",
+  "downloadPdf": "PDF பதிவிறக்கு",
+  "printReceipt": "ரசீது அச்சிடு",
+  "seller": "விற்பனையாளர்",
+  "buyer": "வாங்குபவர்",
+  "hsnCode": "HSN/SAC",
+  "quantity": "அளவு",
+  "rate": "விகிதம்",
+  "taxableAmount": "வரி விதிக்கத்தக்க தொகை",
+  "cgst": "CGST",
+  "sgst": "SGST",
+  "igst": "IGST",
+  "grandTotal": "மொத்தத் தொகை",
+  "amountInWords": "தொகை வார்த்தைகளில்"
+}

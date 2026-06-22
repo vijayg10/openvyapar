@@ -1,0 +1,10 @@
+{
+  "title": "শিফট",
+  "openShift": "শিফট শুরু করুন",
+  "closeShift": "শিফট বন্ধ করুন",
+  "openingCash": "শুরুর নগদ",
+  "closingCash": "সমাপ্তির নগদ",
+  "expectedCash": "প্রত্যাশিত নগদ",
+  "discrepancy": "অমিল",
+  "shiftReport": "শিফট রিপোর্ট"
+}

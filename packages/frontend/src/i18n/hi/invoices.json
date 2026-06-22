@@ -1,0 +1,16 @@
+{
+  "title": "चालान",
+  "downloadPdf": "PDF डाउनलोड करें",
+  "printReceipt": "रसीद प्रिंट करें",
+  "seller": "विक्रेता",
+  "buyer": "क्रेता",
+  "hsnCode": "HSN/SAC",
+  "quantity": "मात्रा",
+  "rate": "दर",
+  "taxableAmount": "कर योग्य राशि",
+  "cgst": "CGST",
+  "sgst": "SGST",
+  "igst": "IGST",
+  "grandTotal": "कुल योग",
+  "amountInWords": "शब्दों में राशि"
+}

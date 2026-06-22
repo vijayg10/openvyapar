@@ -1,0 +1,21 @@
+{
+  "title": "அறிக்கைகள்",
+  "dashboard": "டாஷ்போர்டு",
+  "salesReport": "விற்பனை அறிக்கை",
+  "productReport": "பொருள் அறிக்கை",
+  "taxReport": "GST அறிக்கை",
+  "inventoryReport": "சரக்கு அறிக்கை",
+  "cashierReport": "காசாளர் அறிக்கை",
+  "dateRange": "தேதி வரம்பு",
+  "from": "இருந்து",
+  "to": "வரை",
+  "export": "ஏற்றுமதி",
+  "csv": "CSV",
+  "pdf": "PDF",
+  "totalSales": "மொத்த விற்பனை",
+  "totalTransactions": "பரிவர்த்தனைகள்",
+  "avgTicket": "சராசரி டிக்கெட்",
+  "netSales": "நிகர விற்பனை",
+  "topProducts": "முதன்மை பொருட்கள்",
+  "topCategories": "முதன்மை வகைகள்"
+}

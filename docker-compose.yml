@@ -1,0 +1,111 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: openvyapar-postgres
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: pos_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U user -d pos_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: .
+      dockerfile: packages/backend/Dockerfile
+    container_name: openvyapar-backend
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+      - "5001:5001"
+    environment:
+      DATABASE_URL: postgresql://user:password@postgres:5432/pos_db
+      DB_SSL: "false"
+      JWT_SECRET: change-this-to-a-random-64-char-string-for-production-use-only-do-not-reuse
+      JWT_EXPIRES_IN: 24h
+      ADMIN_JWT_SECRET: change-this-to-a-different-random-64-char-string-for-admin-api-only
+      ADMIN_JWT_EXPIRES_IN: 8h
+      PORT: "4000"
+      ADMIN_PORT: "5001"
+      NODE_ENV: production
+      API_CORS_ORIGIN: http://localhost:3000
+      ADMIN_CORS_ORIGIN: http://localhost:3001
+      UPLOAD_DIR: /app/uploads
+      MAX_FILE_SIZE: "10485760"
+      DEFAULT_GST_STATE_CODE: "29"
+    volumes:
+      - backend_uploads:/app/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: .
+      dockerfile: packages/frontend/Dockerfile
+    container_name: openvyapar-frontend
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+  admin-frontend:
+    build:
+      context: .
+      dockerfile: packages/admin-frontend/Dockerfile
+    container_name: openvyapar-admin-frontend
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    depends_on:
+      - backend
+
+  minio:
+    image: minio/minio:latest
+    container_name: openvyapar-minio
+    restart: unless-stopped
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    command: server /data --console-address ":9001"
+    volumes:
+      - minio_data:/data
+
+  prometheus:
+    image: prom/prometheus:v2.53.0
+    container_name: openvyapar-prometheus
+    restart: unless-stopped
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+    profiles:
+      - monitoring
+
+  grafana:
+    image: grafana/grafana:11.1.0
+    container_name: openvyapar-grafana
+    restart: unless-stopped
+    ports:
+      - "3002:3000"
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: admin
+    profiles:
+      - monitoring
+
+volumes:
+  postgres_data:
+  minio_data:
+  backend_uploads:

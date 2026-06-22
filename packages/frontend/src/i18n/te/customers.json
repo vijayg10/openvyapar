@@ -1,0 +1,16 @@
+{
+  "title": "కస్టమర్లు",
+  "createCustomer": "కస్టమర్ చేర్చు",
+  "name": "పేరు",
+  "phone": "ఫోన్",
+  "email": "ఇమెయిల్",
+  "address": "చిరునామా",
+  "gstin": "GSTIN",
+  "creditBalance": "క్రెడిట్ బ్యాలన్స్",
+  "totalPurchases": "మొత్తం కొనుగోళ్ళు",
+  "transactions": "లావాదేవీలు",
+  "notes": "గమనికలు",
+  "noCustomers": "కస్టమర్లు లేరు",
+  "saveSuccess": "కస్టమర్ విజయవంతంగా సేవ్ చేయబడింది",
+  "purchaseHistory": "కొనుగోలు చరిత్ర"
+}

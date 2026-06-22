@@ -1,0 +1,48 @@
+/* POS page responsive styles */
+.pos-container {
+  height: calc(100vh - 120px);
+}
+
+@media (max-width: 767.98px) {
+  .pos-container {
+    height: auto;
+    min-height: calc(100vh - 120px);
+  }
+}
+
+/* Sidebar responsive styles */
+.sidebar {
+  width: 240px;
+  min-width: 240px;
+  transition: transform 0.3s ease;
+  z-index: 1040;
+}
+
+.sidebar-overlay {
+  display: none;
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    transform: translateX(-100%);
+  }
+
+  .sidebar.sidebar-open {
+    transform: translateX(0);
+  }
+
+  .sidebar-overlay {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1035;
+  }
+}

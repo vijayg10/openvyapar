@@ -1,0 +1,14 @@
+{
+  "title": "রিফান্ড",
+  "processRefund": "রিফান্ড প্রক্রিয়া",
+  "selectItems": "ফেরত দিতে আইটেম নির্বাচন করুন",
+  "quantity": "পরিমাণ",
+  "refundMethod": "রিফান্ড পদ্ধতি",
+  "reason": "কারণ",
+  "cash": "নগদ",
+  "creditNote": "ক্রেডিট নোট",
+  "originalMethod": "মূল পদ্ধতি",
+  "approval": "ম্যানেজার অনুমোদন",
+  "refundSuccess": "রিফান্ড সফলভাবে প্রক্রিয়া হয়েছে",
+  "history": "রিফান্ড ইতিহাস"
+}

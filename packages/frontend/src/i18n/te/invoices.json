@@ -1,0 +1,16 @@
+{
+  "title": "ఇన్‌వాయిస్",
+  "downloadPdf": "PDF డౌన్‌లోడ్ చేయి",
+  "printReceipt": "రసీదు ప్రింట్ చేయి",
+  "seller": "విక్రేత",
+  "buyer": "కొనుగోలుదారు",
+  "hsnCode": "HSN/SAC",
+  "quantity": "పరిమాణం",
+  "rate": "రేటు",
+  "taxableAmount": "పన్ను విధించదగిన మొత్తం",
+  "cgst": "CGST",
+  "sgst": "SGST",
+  "igst": "IGST",
+  "grandTotal": "గ్రాండ్ టోటల్",
+  "amountInWords": "మాటల్లో మొత్తం"
+}

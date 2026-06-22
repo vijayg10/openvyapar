@@ -1,0 +1,13 @@
+{
+  "title": "इन्वेंटरी",
+  "lowStockAlerts": "कम स्टॉक अलर्ट",
+  "adjustStock": "स्टॉक समायोजित करें",
+  "currentStock": "वर्तमान स्टॉक",
+  "newQuantity": "नई मात्रा",
+  "reason": "कारण",
+  "threshold": "सीमा",
+  "shortage": "कमी",
+  "lastUpdated": "अंतिम अपडेट",
+  "adjustSuccess": "स्टॉक सफलतापूर्वक समायोजित किया गया",
+  "noLowStock": "कम स्टॉक आइटम नहीं हैं"
+}

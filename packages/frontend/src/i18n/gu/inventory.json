@@ -1,0 +1,13 @@
+{
+  "title": "ઇન્વેન્ટરી",
+  "lowStockAlerts": "ઓછો સ્ટૉક ચેતવણીઓ",
+  "adjustStock": "સ્ટૉક સમાયોજિત કરો",
+  "currentStock": "હાલનો સ્ટૉક",
+  "newQuantity": "નવો જથ્થો",
+  "reason": "કારણ",
+  "threshold": "મર્યાદા",
+  "shortage": "અછત",
+  "lastUpdated": "છેલ્લે અપડેટ",
+  "adjustSuccess": "સ્ટૉક સફળતાપૂર્વક સમાયોજિત થયો",
+  "noLowStock": "ઓછા સ્ટૉકની વસ્તુઓ નથી"
+}

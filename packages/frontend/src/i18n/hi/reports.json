@@ -1,0 +1,21 @@
+{
+  "title": "रिपोर्ट",
+  "dashboard": "डैशबोर्ड",
+  "salesReport": "बिक्री रिपोर्ट",
+  "productReport": "उत्पाद रिपोर्ट",
+  "taxReport": "GST रिपोर्ट",
+  "inventoryReport": "इन्वेंटरी रिपोर्ट",
+  "cashierReport": "कैशियर रिपोर्ट",
+  "dateRange": "तारीख सीमा",
+  "from": "से",
+  "to": "तक",
+  "export": "निर्यात",
+  "csv": "CSV",
+  "pdf": "PDF",
+  "totalSales": "कुल बिक्री",
+  "totalTransactions": "लेनदेन",
+  "avgTicket": "औसत टिकट",
+  "netSales": "शुद्ध बिक्री",
+  "topProducts": "शीर्ष उत्पाद",
+  "topCategories": "शीर्ष श्रेणियाँ"
+}

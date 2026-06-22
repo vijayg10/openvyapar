@@ -1,0 +1,13 @@
+{
+  "title": "Inventory",
+  "lowStockAlerts": "Low Stock Alerts",
+  "adjustStock": "Adjust Stock",
+  "currentStock": "Current Stock",
+  "newQuantity": "New Quantity",
+  "reason": "Reason",
+  "threshold": "Threshold",
+  "shortage": "Shortage",
+  "lastUpdated": "Last Updated",
+  "adjustSuccess": "Stock adjusted successfully",
+  "noLowStock": "No low stock items"
+}

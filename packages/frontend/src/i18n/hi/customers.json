@@ -1,0 +1,16 @@
+{
+  "title": "ग्राहक",
+  "createCustomer": "ग्राहक जोड़ें",
+  "name": "नाम",
+  "phone": "फ़ोन",
+  "email": "ईमेल",
+  "address": "पता",
+  "gstin": "GSTIN",
+  "creditBalance": "क्रेडिट शेष",
+  "totalPurchases": "कुल खरीदारी",
+  "transactions": "लेनदेन",
+  "notes": "नोट्स",
+  "noCustomers": "कोई ग्राहक नहीं मिला",
+  "saveSuccess": "ग्राहक सफलतापूर्वक सहेजा गया",
+  "purchaseHistory": "खरीदारी इतिहास"
+}

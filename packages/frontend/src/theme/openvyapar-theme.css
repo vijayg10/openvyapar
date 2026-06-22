@@ -1,0 +1,493 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&display=swap");
+
+/* ==========================================================================
+   OpenVyapar Theme
+   Custom Bootstrap 5 overrides for a modern POS design.
+   ========================================================================== */
+
+/* ---------- Base ---------- */
+body {
+  font-family: "Nunito", sans-serif;
+  font-size: 14px;
+  color: #646B72;
+  line-height: 1.5;
+  background-color: #F7F7F7;
+}
+
+::selection {
+  background: #FE9F43;
+  color: #fff;
+  text-shadow: none;
+}
+
+a {
+  color: #FE9F43;
+  transition: all 0.3s ease;
+}
+a:hover {
+  color: #e88a2a;
+}
+
+h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
+  color: #212B36;
+  font-family: "Nunito", sans-serif;
+  font-weight: 700;
+}
+
+/* ---------- Color Overrides ---------- */
+.bg-primary  { background-color: #FE9F43 !important; }
+.bg-secondary { background-color: #092C4C !important; }
+.bg-success  { background-color: #3EB780 !important; }
+.bg-info     { background-color: #155EEF !important; }
+.bg-warning  { background-color: #FFCA18 !important; }
+.bg-danger   { background-color: #FF0000 !important; }
+.bg-dark     { background-color: #1B2850 !important; }
+.bg-light    { background-color: #F9FAFB !important; color: #646B72; }
+
+.text-primary  { color: #FE9F43 !important; }
+.text-secondary { color: #092C4C !important; }
+.text-success  { color: #3EB780 !important; }
+.text-info     { color: #155EEF !important; }
+.text-warning  { color: #FFCA18 !important; }
+.text-danger   { color: #FF0000 !important; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+.btn-primary {
+  background-color: #FE9F43 !important;
+  border-color: #FE9F43 !important;
+  color: #fff;
+  box-shadow: 0 4px 20px rgba(254, 159, 67, 0.15);
+}
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+  background-color: #e88a2a !important;
+  border-color: #e88a2a !important;
+  box-shadow: 0 3px 10px rgba(254, 159, 67, 0.5);
+  color: #fff !important;
+}
+.btn-secondary {
+  background-color: #092C4C !important;
+  border-color: #092C4C !important;
+  color: #fff;
+}
+.btn-secondary:hover, .btn-secondary:focus, .btn-secondary:active {
+  background-color: #051a2d !important;
+  border-color: #051a2d !important;
+  color: #fff !important;
+}
+.btn-success {
+  background-color: #3EB780 !important;
+  border-color: #3EB780 !important;
+  color: #fff;
+}
+.btn-success:hover, .btn-success:focus, .btn-success:active {
+  background-color: #359d6d !important;
+  border-color: #359d6d !important;
+  color: #fff !important;
+}
+.btn-info {
+  background-color: #155EEF !important;
+  border-color: #155EEF !important;
+  color: #fff;
+}
+.btn-info:hover, .btn-info:focus, .btn-info:active {
+  background-color: #0e4fd2 !important;
+  border-color: #0e4fd2 !important;
+  color: #fff !important;
+}
+.btn-warning {
+  background-color: #FFCA18 !important;
+  border-color: #FFCA18 !important;
+  color: #fff;
+}
+.btn-warning:hover, .btn-warning:focus, .btn-warning:active {
+  background-color: #f3bb00 !important;
+  border-color: #f3bb00 !important;
+  color: #fff !important;
+}
+.btn-danger {
+  background-color: #FF0000 !important;
+  border-color: #FF0000 !important;
+  color: #fff;
+}
+.btn-danger:hover, .btn-danger:focus, .btn-danger:active {
+  background-color: #db0000 !important;
+  border-color: #db0000 !important;
+  color: #fff !important;
+}
+.btn-outline-primary {
+  color: #FE9F43;
+  border-color: #FE9F43;
+}
+.btn-outline-primary:hover {
+  background-color: #FE9F43;
+  border-color: #FE9F43;
+  color: #fff;
+}
+.btn-outline-secondary {
+  color: #092C4C;
+  border-color: #092C4C;
+}
+.btn-outline-secondary:hover {
+  background-color: #092C4C;
+  border-color: #092C4C;
+  color: #fff;
+}
+.btn-outline-danger {
+  color: #FF0000;
+  border-color: #FF0000;
+}
+.btn-outline-danger:hover {
+  background-color: #FF0000;
+  border-color: #FF0000;
+  color: #fff;
+}
+.btn-outline-success {
+  color: #3EB780;
+  border-color: #3EB780;
+}
+.btn-outline-success:hover {
+  background-color: #3EB780;
+  border-color: #3EB780;
+  color: #fff;
+}
+
+.btn-link {
+  color: #FE9F43;
+}
+.btn-link:hover {
+  color: #e88a2a;
+}
+
+/* ---------- Cards ---------- */
+.card {
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #E6EAED;
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+.card .card-body {
+  padding: 1.25rem;
+}
+.card .card-header {
+  border-color: #E6EAED;
+  background: transparent;
+  padding: 1rem 1.25rem;
+  font-weight: 700;
+  font-size: 16px;
+  color: #212B36;
+}
+.card .card-footer {
+  border-color: #E6EAED;
+  background: transparent;
+}
+
+/* ---------- Tables ---------- */
+.table {
+  color: #646B72;
+  font-size: 14px;
+}
+.table thead th {
+  background-color: #F9FAFB;
+  color: #212B36;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  border-bottom: 1px solid #E6EAED;
+  padding: 12px 16px;
+}
+.table tbody td {
+  padding: 12px 16px;
+  vertical-align: middle;
+  border-bottom: 1px solid #F0F0F0;
+}
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+  background-color: #FAFBFC;
+}
+.table-hover > tbody > tr:hover > * {
+  background-color: #FFF6EE;
+}
+
+/* ---------- Badges ---------- */
+.badge {
+  font-weight: 600;
+  font-size: 12px;
+  border-radius: 4px;
+  padding: 4px 10px;
+}
+.badge.bg-success, .badge-success {
+  background-color: #3EB780 !important;
+}
+.badge.bg-danger, .badge-danger {
+  background-color: #FF0000 !important;
+}
+.badge.bg-warning, .badge-warning {
+  background-color: #FFCA18 !important;
+}
+.badge.bg-info, .badge-info {
+  background-color: #155EEF !important;
+}
+.badge.bg-secondary, .badge-secondary {
+  background-color: #092C4C !important;
+}
+
+/* ---------- Alerts ---------- */
+.alert {
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* ---------- Forms ---------- */
+.form-control {
+  border-radius: 6px;
+  border-color: #E6EAED;
+  font-size: 14px;
+  color: #212B36;
+  padding: 8px 12px;
+}
+.form-control:focus {
+  border-color: #FE9F43;
+  box-shadow: 0 0 0 0.2rem rgba(254, 159, 67, 0.15);
+}
+.form-select {
+  border-radius: 6px;
+  border-color: #E6EAED;
+}
+.form-select:focus {
+  border-color: #FE9F43;
+  box-shadow: 0 0 0 0.2rem rgba(254, 159, 67, 0.15);
+}
+.form-label, label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #212B36;
+  margin-bottom: 6px;
+}
+
+/* ---------- Input Groups ---------- */
+.input-group-text {
+  background-color: #F9FAFB;
+  border-color: #E6EAED;
+  color: #646B72;
+  font-size: 14px;
+}
+
+/* ---------- Pagination ---------- */
+.pagination .page-link {
+  color: #FE9F43;
+  border-color: #E6EAED;
+  border-radius: 6px;
+  margin: 0 2px;
+  font-size: 14px;
+}
+.pagination .page-item.active .page-link {
+  background-color: #FE9F43;
+  border-color: #FE9F43;
+  color: #fff;
+}
+.pagination .page-link:hover {
+  background-color: #FFF6EE;
+  color: #e88a2a;
+}
+
+/* ---------- Modals ---------- */
+.modal-content {
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+.modal-header {
+  border-color: #E6EAED;
+  padding: 1rem 1.25rem;
+}
+.modal-footer {
+  border-color: #E6EAED;
+}
+
+/* ---------- Nav / Tabs ---------- */
+.nav-pills .nav-link.active {
+  background-color: #FE9F43;
+}
+.nav-link {
+  color: #646B72;
+  transition: all 0.3s ease;
+}
+.nav-link:hover {
+  color: #FE9F43;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* ---------- Spinner ---------- */
+.spinner-border {
+  color: #FE9F43;
+}
+
+/* ---------- Sidebar Theme ---------- */
+.sidebar {
+  background-color: #1B2850 !important;
+}
+.sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.7);
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.sidebar .nav-link:hover {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+.sidebar .nav-link.active {
+  color: #fff !important;
+  background-color: #FE9F43 !important;
+}
+.sidebar .nav-pills .nav-link.active {
+  background-color: #FE9F43 !important;
+}
+
+/* ---------- Page Header Pattern ---------- */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.page-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+/* ---------- Stat Cards ---------- */
+.stat-card .card-body {
+  padding: 1.25rem;
+}
+.stat-card .stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #212B36;
+}
+.stat-card .stat-label {
+  font-size: 13px;
+  color: #646B72;
+  font-weight: 500;
+}
+
+/* ---------- POS Product Grid ---------- */
+.pos-product-card {
+  transition: all 0.2s ease;
+  overflow: hidden;
+}
+.pos-product-card:hover {
+  border-color: #FE9F43 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(254, 159, 67, 0.15);
+}
+.pos-product-card.border-primary {
+  border-color: #FE9F43 !important;
+  border-width: 2px;
+}
+.pos-product-img {
+  position: relative;
+  height: 100px;
+  border-bottom: 1px solid #E6EAED;
+  overflow: hidden;
+}
+.pos-product-check {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+}
+.fs-13 {
+  font-size: 13px;
+}
+
+/* ---------- Payment Method Cards ---------- */
+.payment-method-card {
+  border-color: #E6EAED;
+  background: #fff;
+  color: #092C4C;
+  transition: all 0.3s ease;
+}
+.payment-method-card:hover {
+  border-color: #FE9F43;
+  background-color: #FFF6EE;
+  color: #FE9F43;
+}
+.payment-method-card.active {
+  border-color: #FE9F43;
+  border-width: 2px;
+  background-color: #FFF6EE;
+  color: #FE9F43;
+}
+
+/* ---------- Custom Scrollbar ---------- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+/* ---------- List Group ---------- */
+.list-group-item {
+  border-color: #E6EAED;
+  font-size: 14px;
+}
+
+/* ---------- Responsive Tweaks ---------- */
+@media (max-width: 767.98px) {
+  .page-header h2 {
+    font-size: 20px;
+  }
+  .card .card-body {
+    padding: 1rem;
+  }
+  .table thead th,
+  .table tbody td {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  /* iOS Safari zooms in when focused inputs have font-size < 16px.
+     Setting to 16px prevents the zoom without disabling user scaling. */
+  input,
+  input[type="text"],
+  input[type="number"],
+  input[type="email"],
+  input[type="password"],
+  input[type="search"],
+  input[type="tel"],
+  input[type="url"],
+  input[type="date"],
+  input[type="time"],
+  select,
+  textarea,
+  .form-control,
+  .form-select {
+    font-size: 16px !important;
+  }
+}

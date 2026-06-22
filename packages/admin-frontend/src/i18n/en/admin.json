@@ -1,0 +1,37 @@
+{
+  "dashboard": {
+    "title": "Dashboard",
+    "totalTenants": "Total Tenants",
+    "activeTenants": "Active",
+    "suspendedTenants": "Suspended",
+    "totalTransactions": "Transactions",
+    "totalSales": "Total Sales",
+    "topTenants": "Top Tenants"
+  },
+  "tenants": {
+    "title": "Tenants",
+    "create": "Create Tenant",
+    "businessName": "Business Name",
+    "gstin": "GSTIN",
+    "stateCode": "State Code",
+    "address": "Address",
+    "status": "Status",
+    "owner": "Owner",
+    "active": "Active",
+    "suspended": "Suspended",
+    "suspend": "Suspend",
+    "activate": "Activate",
+    "reason": "Suspension Reason",
+    "noTenants": "No tenants found"
+  },
+  "users": {
+    "title": "Admin Users",
+    "create": "Add Admin",
+    "name": "Name",
+    "email": "Email",
+    "role": "Role",
+    "admin": "Admin",
+    "sales": "Sales",
+    "support": "Support"
+  }
+}

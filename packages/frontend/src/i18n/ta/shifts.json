@@ -1,0 +1,10 @@
+{
+  "title": "பணிநேரம்",
+  "openShift": "பணிநேரம் தொடங்கு",
+  "closeShift": "பணிநேரம் முடி",
+  "openingCash": "தொடக்கப் பணம்",
+  "closingCash": "முடிவுப் பணம்",
+  "expectedCash": "எதிர்பார்க்கப்படும் பணம்",
+  "discrepancy": "வேறுபாடு",
+  "shiftReport": "பணிநேர அறிக்கை"
+}

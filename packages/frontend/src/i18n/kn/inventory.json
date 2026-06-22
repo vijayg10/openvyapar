@@ -1,0 +1,13 @@
+{
+  "title": "ಇನ್ವೆಂಟರಿ",
+  "lowStockAlerts": "ಕಡಿಮೆ ಸ್ಟಾಕ್ ಎಚ್ಚರಿಕೆಗಳು",
+  "adjustStock": "ಸ್ಟಾಕ್ ಸರಿಹೊಂದಿಸು",
+  "currentStock": "ಪ್ರಸ್ತುತ ಸ್ಟಾಕ್",
+  "newQuantity": "ಹೊಸ ಪ್ರಮಾಣ",
+  "reason": "ಕಾರಣ",
+  "threshold": "ಮಿತಿ",
+  "shortage": "ಕೊರತೆ",
+  "lastUpdated": "ಕೊನೆಯ ನವೀಕರಣ",
+  "adjustSuccess": "ಸ್ಟಾಕ್ ಯಶಸ್ವಿಯಾಗಿ ಸರಿಹೊಂದಿಸಲಾಗಿದೆ",
+  "noLowStock": "ಕಡಿಮೆ ಸ್ಟಾಕ್ ವಸ್ತುಗಳಿಲ್ಲ"
+}

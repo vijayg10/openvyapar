@@ -1,0 +1,13 @@
+{
+  "title": "ইনভেন্টরি",
+  "lowStockAlerts": "কম স্টক সতর্কতা",
+  "adjustStock": "স্টক সমন্বয় করুন",
+  "currentStock": "বর্তমান স্টক",
+  "newQuantity": "নতুন পরিমাণ",
+  "reason": "কারণ",
+  "threshold": "সীমা",
+  "shortage": "ঘাটতি",
+  "lastUpdated": "শেষ আপডেট",
+  "adjustSuccess": "স্টক সফলভাবে সমন্বয় হয়েছে",
+  "noLowStock": "কম স্টক আইটেম নেই"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "ఇన్వెంటరీ",
+  "lowStockAlerts": "తక్కువ స్టాక్ హెచ్చరికలు",
+  "adjustStock": "స్టాక్ సరిచేయి",
+  "currentStock": "ప్రస్తుత స్టాక్",
+  "newQuantity": "కొత్త పరిమాణం",
+  "reason": "కారణం",
+  "threshold": "పరిమితి",
+  "shortage": "కొరత",
+  "lastUpdated": "చివరి అప్‌డేట్",
+  "adjustSuccess": "స్టాక్ విజయవంతంగా సరిచేయబడింది",
+  "noLowStock": "తక్కువ స్టాక్ వస్తువులు లేవు"
+}

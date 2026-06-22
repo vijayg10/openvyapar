@@ -1,0 +1,13 @@
+{
+  "title": "इन्व्हेंटरी",
+  "lowStockAlerts": "कमी स्टॉक सूचना",
+  "adjustStock": "स्टॉक समायोजित करा",
+  "currentStock": "सध्याचा स्टॉक",
+  "newQuantity": "नवीन प्रमाण",
+  "reason": "कारण",
+  "threshold": "मर्यादा",
+  "shortage": "तुटवडा",
+  "lastUpdated": "शेवटचे अपडेट",
+  "adjustSuccess": "स्टॉक यशस्वीरित्या समायोजित केला",
+  "noLowStock": "कमी स्टॉक वस्तू नाहीत"
+}

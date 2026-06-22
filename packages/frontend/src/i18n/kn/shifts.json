@@ -1,0 +1,10 @@
+{
+  "title": "ಶಿಫ್ಟ್‌ಗಳು",
+  "openShift": "ಶಿಫ್ಟ್ ಪ್ರಾರಂಭಿಸು",
+  "closeShift": "ಶಿಫ್ಟ್ ಮುಗಿಸು",
+  "openingCash": "ಆರಂಭಿಕ ನಗದು",
+  "closingCash": "ಮುಕ್ತಾಯ ನಗದು",
+  "expectedCash": "ನಿರೀಕ್ಷಿತ ನಗದು",
+  "discrepancy": "ವ್ಯತ್ಯಾಸ",
+  "shiftReport": "ಶಿಫ್ಟ್ ವರದಿ"
+}

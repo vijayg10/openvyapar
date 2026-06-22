@@ -1,0 +1,21 @@
+{
+  "title": "রিপোর্ট",
+  "dashboard": "ড্যাশবোর্ড",
+  "salesReport": "বিক্রয় রিপোর্ট",
+  "productReport": "পণ্য রিপোর্ট",
+  "taxReport": "GST রিপোর্ট",
+  "inventoryReport": "ইনভেন্টরি রিপোর্ট",
+  "cashierReport": "ক্যাশিয়ার রিপোর্ট",
+  "dateRange": "তারিখ পরিসীমা",
+  "from": "থেকে",
+  "to": "পর্যন্ত",
+  "export": "রপ্তানি",
+  "csv": "CSV",
+  "pdf": "PDF",
+  "totalSales": "মোট বিক্রয়",
+  "totalTransactions": "লেনদেন",
+  "avgTicket": "গড় টিকেট",
+  "netSales": "নিট বিক্রয়",
+  "topProducts": "শীর্ষ পণ্য",
+  "topCategories": "শীর্ষ বিভাগ"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "परतावा",
+  "processRefund": "परतावा प्रक्रिया",
+  "selectItems": "परत करण्यासाठी वस्तू निवडा",
+  "quantity": "प्रमाण",
+  "refundMethod": "परतावा पद्धत",
+  "reason": "कारण",
+  "cash": "रोख",
+  "creditNote": "क्रेडिट नोट",
+  "originalMethod": "मूळ पद्धत",
+  "approval": "व्यवस्थापक मंजुरी",
+  "refundSuccess": "परतावा यशस्वीरित्या प्रक्रिया केला",
+  "history": "परतावा इतिहास"
+}

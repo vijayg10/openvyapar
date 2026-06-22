@@ -1,0 +1,19 @@
+{
+  "title": "बिक्री",
+  "createSale": "नई बिक्री",
+  "invoiceNumber": "चालान #",
+  "date": "तारीख",
+  "customer": "ग्राहक",
+  "cashier": "कैशियर",
+  "subtotal": "उप-योग",
+  "discount": "छूट",
+  "tax": "कर",
+  "total": "कुल",
+  "status": "स्थिति",
+  "viewDetails": "विवरण देखें",
+  "noSales": "कोई बिक्री नहीं मिली",
+  "holdSale": "बिक्री होल्ड करें",
+  "heldSales": "होल्ड बिक्री",
+  "recall": "वापस लाएँ",
+  "discard": "रद्द करें"
+}

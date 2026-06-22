@@ -1,0 +1,21 @@
+{
+  "title": "నివేదికలు",
+  "dashboard": "డాష్‌బోర్డ్",
+  "salesReport": "అమ్మకాల నివేదిక",
+  "productReport": "ఉత్పత్తి నివేదిక",
+  "taxReport": "GST నివేదిక",
+  "inventoryReport": "ఇన్వెంటరీ నివేదిక",
+  "cashierReport": "క్యాషియర్ నివేదిక",
+  "dateRange": "తేదీ పరిధి",
+  "from": "నుండి",
+  "to": "వరకు",
+  "export": "ఎగుమతి",
+  "csv": "CSV",
+  "pdf": "PDF",
+  "totalSales": "మొత్తం అమ్మకాలు",
+  "totalTransactions": "లావాదేవీలు",
+  "avgTicket": "సగటు టికెట్",
+  "netSales": "నికర అమ్మకాలు",
+  "topProducts": "టాప్ ఉత్పత్తులు",
+  "topCategories": "టాప్ వర్గాలు"
+}

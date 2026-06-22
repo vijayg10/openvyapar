@@ -1,0 +1,21 @@
+{
+  "title": "अहवाल",
+  "dashboard": "डॅशबोर्ड",
+  "salesReport": "विक्री अहवाल",
+  "productReport": "उत्पादन अहवाल",
+  "taxReport": "GST अहवाल",
+  "inventoryReport": "इन्व्हेंटरी अहवाल",
+  "cashierReport": "कॅशियर अहवाल",
+  "dateRange": "तारीख श्रेणी",
+  "from": "पासून",
+  "to": "पर्यंत",
+  "export": "निर्यात",
+  "csv": "CSV",
+  "pdf": "PDF",
+  "totalSales": "एकूण विक्री",
+  "totalTransactions": "व्यवहार",
+  "avgTicket": "सरासरी तिकीट",
+  "netSales": "निव्वळ विक्री",
+  "topProducts": "टॉप उत्पादने",
+  "topCategories": "टॉप वर्ग"
+}

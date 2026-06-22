@@ -1,0 +1,14 @@
+{
+  "title": "वापसी",
+  "processRefund": "वापसी प्रक्रिया",
+  "selectItems": "वापसी के लिए आइटम चुनें",
+  "quantity": "मात्रा",
+  "refundMethod": "वापसी विधि",
+  "reason": "कारण",
+  "cash": "नकद",
+  "creditNote": "क्रेडिट नोट",
+  "originalMethod": "मूल विधि",
+  "approval": "प्रबंधक अनुमोदन",
+  "refundSuccess": "वापसी सफलतापूर्वक संसाधित",
+  "history": "वापसी इतिहास"
+}

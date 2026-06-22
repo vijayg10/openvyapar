@@ -1,0 +1,16 @@
+{
+  "title": "வாடிக்கையாளர்கள்",
+  "createCustomer": "வாடிக்கையாளர் சேர்",
+  "name": "பெயர்",
+  "phone": "தொலைபேசி",
+  "email": "மின்னஞ்சல்",
+  "address": "முகவரி",
+  "gstin": "GSTIN",
+  "creditBalance": "கடன் இருப்பு",
+  "totalPurchases": "மொத்த கொள்முதல்",
+  "transactions": "பரிவர்த்தனைகள்",
+  "notes": "குறிப்புகள்",
+  "noCustomers": "வாடிக்கையாளர்கள் இல்லை",
+  "saveSuccess": "வாடிக்கையாளர் வெற்றிகரமாக சேமிக்கப்பட்டது",
+  "purchaseHistory": "கொள்முதல் வரலாறு"
+}

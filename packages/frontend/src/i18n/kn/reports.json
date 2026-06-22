@@ -1,0 +1,21 @@
+{
+  "title": "ವರದಿಗಳು",
+  "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+  "salesReport": "ಮಾರಾಟ ವರದಿ",
+  "productReport": "ಉತ್ಪನ್ನ ವರದಿ",
+  "taxReport": "GST ವರದಿ",
+  "inventoryReport": "ಇನ್ವೆಂಟರಿ ವರದಿ",
+  "cashierReport": "ಕ್ಯಾಷಿಯರ್ ವರದಿ",
+  "dateRange": "ದಿನಾಂಕ ವ್ಯಾಪ್ತಿ",
+  "from": "ಇಂದ",
+  "to": "ವರೆಗೆ",
+  "export": "ರಫ್ತು",
+  "csv": "CSV",
+  "pdf": "PDF",
+  "totalSales": "ಒಟ್ಟು ಮಾರಾಟ",
+  "totalTransactions": "ವಹಿವಾಟುಗಳು",
+  "avgTicket": "ಸರಾಸರಿ ಟಿಕೆಟ್",
+  "netSales": "ನಿವ್ವಳ ಮಾರಾಟ",
+  "topProducts": "ಟಾಪ್ ಉತ್ಪನ್ನಗಳು",
+  "topCategories": "ಟಾಪ್ ವರ್ಗಗಳು"
+}

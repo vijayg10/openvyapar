@@ -1,0 +1,14 @@
+{
+  "title": "રિફંડ",
+  "processRefund": "રિફંડ પ્રક્રિયા",
+  "selectItems": "પરત કરવા માટે વસ્તુઓ પસંદ કરો",
+  "quantity": "જથ્થો",
+  "refundMethod": "રિફંડ પદ્ધતિ",
+  "reason": "કારણ",
+  "cash": "રોકડ",
+  "creditNote": "ક્રેડિટ નોટ",
+  "originalMethod": "મૂળ પદ્ધતિ",
+  "approval": "મેનેજર મંજૂરી",
+  "refundSuccess": "રિફંડ સફળતાપૂર્વક પ્રક્રિયા થયું",
+  "history": "રિફંડ ઇતિહાસ"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "અહેવાલ",
+  "dashboard": "ડેશબોર્ડ",
+  "salesReport": "વેચાણ અહેવાલ",
+  "productReport": "ઉત્પાદન અહેવાલ",
+  "taxReport": "GST અહેવાલ",
+  "inventoryReport": "ઇન્વેન્ટરી અહેવાલ",
+  "cashierReport": "કેશિયર અહેવાલ",
+  "dateRange": "તારીખ શ્રેણી",
+  "from": "થી",
+  "to": "સુધી",
+  "export": "નિકાસ",
+  "csv": "CSV",
+  "pdf": "PDF",
+  "totalSales": "કુલ વેચાણ",
+  "totalTransactions": "વ્યવહારો",
+  "avgTicket": "સરેરાશ ટિકિટ",
+  "netSales": "ચોખ્ખું વેચાણ",
+  "topProducts": "ટોચના ઉત્પાદનો",
+  "topCategories": "ટોચના વર્ગો"
+}
